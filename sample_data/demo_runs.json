@@ -1,0 +1,64 @@
+[
+  {
+    "RTX 4090 (new)": [
+      {
+        "product_name": "Example RTX 4090 Gaming OC 24GB GDDR6X Graphics Card",
+        "price": 1899.99,
+        "url": "https://www.ebay.com/itm/100000000001"
+      },
+      {
+        "product_name": "Example RTX 4090 Founders Style 24GB",
+        "price": 1799.0,
+        "url": "https://www.ebay.com/itm/100000000002"
+      },
+      {
+        "product_name": "Example RTX 4090 Liquid Cooled 24GB",
+        "price": 2149.5,
+        "url": "https://www.ebay.com/itm/100000000003"
+      }
+    ],
+    "Mechanical keyboard under $150": [
+      {
+        "product_name": "Example 75% Hot-Swap Mechanical Keyboard, Brown Switches",
+        "price": 89.99,
+        "url": "https://www.ebay.com/itm/100000000004"
+      },
+      {
+        "product_name": "Example Full-Size RGB Mechanical Keyboard",
+        "price": 129.0,
+        "url": "https://www.ebay.com/itm/100000000005"
+      }
+    ]
+  },
+  {
+    "RTX 4090 (new)": [
+      {
+        "product_name": "Example RTX 4090 Gaming OC 24GB GDDR6X Graphics Card",
+        "price": 1749.99,
+        "url": "https://www.ebay.com/itm/100000000001"
+      },
+      {
+        "product_name": "Example RTX 4090 Founders Style 24GB",
+        "price": 1799.0,
+        "url": "https://www.ebay.com/itm/100000000002"
+      },
+      {
+        "product_name": "Example RTX 4090 Liquid Cooled 24GB",
+        "price": 2189.5,
+        "url": "https://www.ebay.com/itm/100000000003"
+      }
+    ],
+    "Mechanical keyboard under $150": [
+      {
+        "product_name": "Example 75% Hot-Swap Mechanical Keyboard, Brown Switches",
+        "price": 79.99,
+        "url": "https://www.ebay.com/itm/100000000004"
+      },
+      {
+        "product_name": "Example Full-Size RGB Mechanical Keyboard",
+        "price": 129.0,
+        "url": "https://www.ebay.com/itm/100000000005"
+      }
+    ]
+  }
+]

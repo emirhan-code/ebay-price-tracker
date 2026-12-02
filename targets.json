@@ -1,0 +1,4 @@
+[
+  {"name": "RTX 4090 (new)", "query": "RTX 4090", "new_only": true, "min_price": null, "max_price": null},
+  {"name": "Mechanical keyboard under $150", "query": "mechanical keyboard", "new_only": true, "min_price": 40, "max_price": 150}
+]
